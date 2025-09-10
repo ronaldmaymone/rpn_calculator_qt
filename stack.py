@@ -20,6 +20,9 @@ class Stack():
         for val in self.data:
             text += f"{val}\n"
         return text
+
+    def dump_list(self) -> list:
+        return self.data.copy()
     
     def length(self):
         return len(self.data)

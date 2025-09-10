@@ -1,5 +1,7 @@
+from stack import Stack
+
 class RPNCalculator():
-    def __init__(self, stack):
+    def __init__(self, stack : Stack):
         self.stack = stack
 
     def add(self):
@@ -39,6 +41,9 @@ class RPNCalculator():
             return
         self.stack.push(a / b)
 
-    def show_stack(self):
+    def show_stack_debug(self):
         print("-- Current Stack --")
         print(self.stack.dump())
+
+    def dump_stack(self):
+        return self.stack.dump_list()
